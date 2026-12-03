@@ -3,10 +3,6 @@ arquivos = ["Roubo","Assalto"]
 arquivos.append("Sequestro")
 
 
-def nova_investigacao():
-    print("Iniciando nova investigação...")
-
-
 def listar_casos():
     for numerador, arquivo in enumerate(arquivos, start=1):
         print(numerador, arquivo)
@@ -33,14 +29,14 @@ def arquivo_casos():
     print("Abrindo arquivos de casos...")
     listar_casos()
 
-    while True:
-        exclusao=input("Deseja excluir um caso (S/N)? ")
+    #while True:
+        #exclusao=input("Deseja excluir um caso (S/N)? ")
 
-        if exclusao=="S" or exclusao=="s":
-            excluir_caso()
-            break
-        elif exclusao=="N" or exclusao=="n":
-            print("Voltando ao menu...")
-            break
-        else:
-            print("Opção inválida, digite novamente.")
+        #if exclusao=="S" or exclusao=="s":
+            #excluir_caso()
+            #break
+        #elif exclusao=="N" or exclusao=="n":
+            #print("Voltando ao menu...")
+            #break
+        #else:
+            #print("Opção inválida, digite novamente.")

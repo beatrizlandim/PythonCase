@@ -1,7 +1,7 @@
 import investigacoes
 
 
-menu = "==============================\n          PYTHONCASE\n     SISTEMA INVESTIGATIVO\n==============================\n[1] NOVA INVESTIGAÇÃO\n[2] CONTINUAR INVESTIGAÇÃO\n[3] ARQUIVO DE CASOS\n[4] ESTATÍSTICAS\n[5] CONFIGURAÇÕES\n[0] SAIR DO SISTEMA"
+menu = "==============================\n          PYTHONCASE\n     SISTEMA INVESTIGATIVO\n==============================\n[1] ARQUIVO DE CASOS\n[2] CONTINUAR INVESTIGAÇÃO\n[3] ESTATÍSTICAS\n[4] CONFIGURAÇÕES\n[0] SAIR DO SISTEMA"
 
 
 while True:
@@ -20,7 +20,7 @@ while True:
         break
 
     elif opcao_menu==1:
-        investigacoes.nova_investigacao()
+        investigacoes.arquivo_casos()
 
     elif opcao_menu== 2:
         investigacoes.continuar_investigacao()
